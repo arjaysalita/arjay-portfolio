@@ -58,19 +58,19 @@
   <main>
     <!-- ================= HERO ================= -->
     <section class="hero container">
-      <div class="hero__content reveal">
-        <p class="hero__eyebrow">Hello, I'm</p>
-        <h1 class="hero__name">Ar-jay J. Salita</h1>
-        <p class="hero__title">IT Graduate <span class="dot">&bull;</span> Data Entry <span class="dot">&bull;</span> Office Administration <span class="dot">&bull;</span> Graphic Design <span class="dot">&bull;</span> Web Development</p>
-        <p class="hero__intro">A motivated and detail-oriented Information Technology graduate from Baggao, Cagayan — eager to apply academic knowledge, develop professional skills, and contribute positively to your organization's goals.</p>
-        <div class="hero__actions">
+      <div class="hero__content">
+        <p class="hero__eyebrow hero__anim">Hello, I'm</p>
+        <h1 class="hero__name hero__anim">Ar-jay J. Salita</h1>
+        <p class="hero__title hero__anim" aria-label="IT Graduate | Data Entry | Office Administration | Graphic Design | Web Development"><span id="typed-text">IT Graduate &bull; Data Entry &bull; Office Administration &bull; Graphic Design &bull; Web Development</span><span class="type-caret" aria-hidden="true"></span></p>
+        <p class="hero__intro hero__anim">A motivated and detail-oriented Information Technology graduate from Baggao, Cagayan — eager to apply academic knowledge, develop professional skills, and contribute positively to your organization's goals.</p>
+        <div class="hero__actions hero__anim">
           <a href="#contact" class="btn btn--primary">Get In Touch</a>
           <a href="documents/resume.pdf" download class="btn btn--outline">
             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             Download Resume
           </a>
         </div>
-        <ul class="hero__meta">
+        <ul class="hero__meta hero__anim">
           <li>
             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
             <a href="tel:+639273296340">0927 329 6340</a>
@@ -82,13 +82,35 @@
         </ul>
       </div>
 
-      <div class="hero__media reveal">
+      <div class="hero__media">
         <div class="hero__frame">
           <img src="assets/profile-photo.webp" alt="Professional portrait of Ar-jay J. Salita" width="640" height="800" fetchpriority="high">
         </div>
         <div class="hero__badge">
           <span class="hero__badge-dot"></span>
           Open to entry-level opportunities
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STATS ================= -->
+    <section class="stats" aria-label="Key figures">
+      <div class="container stats__grid reveal">
+        <div class="stat">
+          <span class="stat__num" data-count="4">0</span>
+          <span class="stat__label">Projects</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-count="100">0</span>
+          <span class="stat__label">Training Hours</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-count="2">0</span>
+          <span class="stat__label">Certificates</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-count="2">0</span>
+          <span class="stat__label">Internships</span>
         </div>
       </div>
     </section>
