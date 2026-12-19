@@ -181,9 +181,12 @@
   if (heroImg && !heroImg.complete) {
     heroImg.addEventListener("load", markLoaded, { once: true });
     heroImg.addEventListener("error", markLoaded, { once: true });
+    // Fallback so the hero never stays hidden
+    setTimeout(markLoaded, 1500);
+  } else {
+    // Image already cached/decoded — reveal right away
+    setTimeout(markLoaded, 60);
   }
-  // Fallback so the hero never stays hidden
-  setTimeout(markLoaded, 1200);
 
   /* ---------- 2. Typing effect ---------- */
   var typedEl = document.getElementById("typed-text");
