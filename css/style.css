@@ -397,9 +397,65 @@ html[data-theme="dark"] .theme-toggle .icon-moon { display: block; }
 }
 
 /* ---------- Skills ---------- */
+.skills-group + .skills-group { margin-top: clamp(30px, 4vw, 46px); }
+.skills-group__title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 650;
+  margin-bottom: 18px;
+  color: var(--text);
+}
+.skills-group__num {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  padding: 4px 11px;
+  border-radius: 999px;
+}
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 18px;
+}
+.tech-card {
+  text-align: center;
+  padding: 26px 20px 24px;
+}
+.tech-card__logo {
+  display: block;
+  width: 54px;
+  height: 54px;
+  margin: 0 auto 16px;
+}
+.tech-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 650;
+  margin-bottom: 6px;
+}
+.tech-card p {
+  font-size: 0.85rem;
+  color: var(--text-soft);
+  line-height: 1.5;
+  min-height: 2.6em;
+  margin-bottom: 16px;
+}
+.tech-card .skill-card__level { margin-top: 0; }
+.tech-grid .tech-card:nth-child(2) .skill-card__level span { transition-delay: 0.1s; }
+.tech-grid .tech-card:nth-child(3) .skill-card__level span { transition-delay: 0.2s; }
+.tech-grid .tech-card:nth-child(4) .skill-card__level span { transition-delay: 0.3s; }
+.tech-grid .tech-card:nth-child(5) .skill-card__level span { transition-delay: 0.4s; }
+
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
   gap: 20px;
 }
 .skill-card {
@@ -965,13 +1021,13 @@ body.is-loaded .hero__frame img { transform: scale(1); }
 .section__head.in-view .section__title .wi { transform: translate3d(0, 0, 0); }
 
 /* ---------- 5+6. Skill cards: fade reveal owned by translate, tilt by JS ---------- */
-.skills-grid .reveal {
+.skill-card.reveal {
   transform: none;
   translate: 0 26px;
   transition: opacity 0.7s ease, translate 0.7s cubic-bezier(0.22, 1, 0.36, 1),
     transform 0.16s ease-out, box-shadow 0.3s ease, border-color 0.3s ease;
 }
-.skills-grid .reveal.in-view { translate: 0 0; }
+.skill-card.reveal.in-view { translate: 0 0; }
 .skill-card::after {
   content: "";
   position: absolute;
@@ -1067,7 +1123,7 @@ html[data-theme="dark"] .skill-card::after {
   .hero::before, .hero::after, .type-caret { animation: none; }
   .btn::before { display: none; }
   .section__title .wi { transform: none; transition: none; }
-  .skills-grid .reveal { translate: none; }
+  .skills-grid .reveal, .skill-card.reveal { translate: none; }
   .js .timeline::before { transform: scaleY(1); transition: none; }
   .js .timeline__marker { transform: scale(1); transition: none; }
   .skill-card__level span { transition: none; }
