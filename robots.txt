@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arjaysalita.github.io/arjay-portfolio/sitemap.xml
